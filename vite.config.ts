@@ -4,6 +4,7 @@
   import path from 'path';
 
   export default defineConfig({
+    base: '/My-Detail/',
     plugins: [react()],
     resolve: {
       extensions: ['.js', '.jsx', '.ts', '.tsx', '.json'],
